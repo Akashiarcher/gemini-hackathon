@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.envrc
+
+# VS Code (可选：不想提交本机设置就忽略)
+.vscode/
+
+# Local data
+data/
